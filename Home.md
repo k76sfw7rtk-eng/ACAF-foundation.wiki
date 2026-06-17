@@ -3,7 +3,7 @@
 <img width="832" height="1248" alt="IMG_4247" src="https://github.com/user-attachments/assets/3f268c8b-88a5-48f9-b152-fb74c4667f2c" />
 
 
-> **Secure. Steal. Sell.**
+> **Steal. Secure. Sell.**
 
 **Profit Through Procurement.**
 
@@ -14,7 +14,7 @@ The **Anomalous Commerce & Acquisition Foundation (ACAF)** is a rogue black-mark
 
 Unlike traditional containment groups, ACAF **acquires** anomalies — through theft, bribery, or force — and **monetizes** them by selling or leasing to private buyers, corporations, and rival Groups of Interest.
 
-**Motto:** Secure. Steal. Sell.
+**Motto:** Steal. Secure. Sell.
 
 ---
 
