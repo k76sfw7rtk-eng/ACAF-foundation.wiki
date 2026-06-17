@@ -1,7 +1,7 @@
 # Anomalous Commerce & Acquisition Foundation (ACAF)
 
 <img width="832" height="1248" alt="IMG_4247" src="https://github.com/user-attachments/assets/3f268c8b-88a5-48f9-b152-fb74c4667f2c" />
-(https://github.com/YOUR-USERNAME/Acaf/raw/main/
+
 
 > **Secure. Steal. Sell.**
 
