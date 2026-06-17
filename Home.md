@@ -3,7 +3,7 @@
 <img width="832" height="1248" alt="IMG_4247" src="https://github.com/user-attachments/assets/3f268c8b-88a5-48f9-b152-fb74c4667f2c" />
 
 
-> **Steal. Secure. Sell.**
+> **Secure. Steal. Sell.**
 
 **Profit Through Procurement.**
 
