@@ -1,6 +1,6 @@
 # Anomalous Commerce & Acquisition Foundation (ACAF)
 
-Acaf logo(https://github.com/YOUR-USERNAME/Acaf/raw/main/ACAF_Logo.png)  
+ACAF_Logo.png(https://github.com/YOUR-USERNAME/Acaf/raw/main/ACAF_Logo.png)  
 *(Upload your logo to the repo first and update the link)*
 
 > **Secure. Steal. Sell.**
