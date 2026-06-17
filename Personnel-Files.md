@@ -14,4 +14,4 @@ Disgraced MTF operative. Leads field teams on high-risk thefts. Known for calm u
 
 ### The Accountant
 **Role:** Finance & Logistics  
-Former Foundation finance officer. Handles black-market sales, cryptocurrency transactions, and client relations.
+Former Foundation finance officer. Handles black-market sales, cryptocurrency transactions, and client relations. Real name redacted
